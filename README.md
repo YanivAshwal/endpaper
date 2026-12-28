@@ -36,3 +36,7 @@ python3 build.py     # packs src/ into both editions, in dist/
 ```
 
 New to the code? Start with [guide/0-start-here.md](guide/0-start-here.md).
+
+## License
+
+[MIT](LICENSE). Use it, change it and share it, as long as you keep the copyright notice.
