@@ -1,0 +1,12 @@
+{
+  "addons": {
+    "endpaper-zen@bookmarks.addon": {
+      "updates": [
+        {
+          "version": "1.0.0",
+          "update_link": "https://github.com/YanivAshwal/endpaper/releases/download/v1.0.0/endpaper-zen-1.0.0.xpi"
+        }
+      ]
+    }
+  }
+}

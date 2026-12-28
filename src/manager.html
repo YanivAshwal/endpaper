@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>Endpaper</title>
+<link rel="icon" href="icon.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="manager">
+<nav class="side" aria-label="Library">
+  <div class="brand"><img src="icon.svg" alt=""><span>Endpaper</span></div>
+  <div id="views"></div>
+  <div id="spaces"></div>
+  <div class="side-head"><span>Folders</span><button id="new-folder" class="icon-btn" title="New folder" aria-label="New folder"></button></div>
+  <div id="tree"></div>
+</nav>
+<main>
+  <header class="top">
+    <label class="search"><span id="search-icon"></span><input id="search" type="search" placeholder="Search all bookmarks" aria-label="Search all bookmarks" autocomplete="off" spellcheck="false"><kbd>/</kbd></label>
+    <select id="sort" aria-label="Sort by">
+      <option value="manual">My order</option>
+      <option value="newest">Newest first</option>
+      <option value="oldest">Oldest first</option>
+      <option value="name">Name</option>
+      <option value="space">Group by space</option>
+      <option value="folder">Group by folder</option>
+      <option value="site">Group by site</option>
+    </select>
+    <div class="seg" role="group" aria-label="Layout">
+      <button id="as-list" title="List" aria-label="List"></button>
+      <button id="as-grid" title="Grid" aria-label="Grid"></button>
+    </div>
+  </header>
+  <div class="scroll" id="scroll">
+    <div id="welcome"></div>
+    <div class="heading">
+      <div><div id="crumbs"></div><div class="title-row"><span id="title-icon"></span><h1 id="title"></h1></div><p id="subtitle"></p></div>
+      <div id="heading-actions"></div>
+    </div>
+    <div id="lens"></div>
+    <div id="subfolders"></div>
+    <div id="items"></div>
+    <div id="sentinel"></div>
+  </div>
+  <div id="bulk" class="bulk" hidden></div>
+  <div id="toast" class="toast" role="status" hidden></div>
+</main>
+<dialog id="dialog"></dialog>
+<div id="menu" class="menu" role="menu" hidden></div>
+<script src="edition.js"></script>
+<script src="voice.js"></script>
+<script src="common.js"></script>
+<script src="manager.js"></script>
+</body>
+</html>

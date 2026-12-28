@@ -1,0 +1,72 @@
+{
+  "manifest_version": 3,
+  "name": "Endpaper: a cozy bookmark manager",
+  "short_name": "Endpaper",
+  "version": "1.0.0",
+  "description": "Your bookmarks as a small, well-kept library. Search, sort, tidy duplicates, and save pages in two keystrokes. Nothing leaves your browser.",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "endpaper@bookmarks.addon",
+      "strict_min_version": "142.0",
+      "data_collection_permissions": {
+        "required": [
+          "none"
+        ]
+      }
+    }
+  },
+  "permissions": [
+    "bookmarks",
+    "tabs",
+    "storage"
+  ],
+  "icons": {
+    "48": "icon.svg",
+    "96": "icon.svg"
+  },
+  "action": {
+    "default_title": "Save to Endpaper",
+    "default_popup": "popup.html",
+    "default_icon": "icon.svg",
+    "default_area": "navbar"
+  },
+  "background": {
+    "scripts": [
+      "common.js",
+      "background.js"
+    ]
+  },
+  "commands": {
+    "open-manager": {
+      "suggested_key": {
+        "default": "Alt+Shift+B"
+      },
+      "description": "Open Endpaper"
+    },
+    "_execute_action": {
+      "suggested_key": {
+        "default": "Alt+Shift+S"
+      },
+      "description": "Save the current page"
+    }
+  },
+  "experiment_apis": {
+    "zenSpaces": {
+      "schema": "zen/schema.json",
+      "parent": {
+        "scopes": [
+          "addon_parent"
+        ],
+        "paths": [
+          [
+            "zenSpaces"
+          ]
+        ],
+        "script": "zen/api.js",
+        "events": [
+          "startup"
+        ]
+      }
+    }
+  }
+}

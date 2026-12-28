@@ -1,0 +1,17 @@
+[
+  {
+    "namespace": "zenSpaces",
+    "description": "Reads Zen's spaces and which bookmarks belong to them.",
+    "events": [{ "name": "onChanged", "type": "function", "description": "A bookmark's spaces changed.", "parameters": [] }],
+    "functions": [
+      { "name": "getState", "type": "function", "async": true, "description": "Spaces, the active one, and bookmark links.", "parameters": [] },
+      {
+        "name": "setSpaces", "type": "function", "async": true, "description": "Replaces the spaces of each given bookmark.",
+        "parameters": [{
+          "name": "changes", "type": "array",
+          "items": { "type": "object", "properties": { "id": { "type": "string" }, "spaces": { "type": "array", "items": { "type": "string" } } } }
+        }]
+      }
+    ]
+  }
+]
