@@ -17,6 +17,8 @@ It works directly on your browser's own bookmarks. No account, no import, no net
 
 Install one or the other, not both.
 
+**[Get the store edition from Mozilla](https://addons.mozilla.org/firefox/addon/endpaper-cozy-bookmark-manager/)**, or follow the steps below for the Zen edition.
+
 ### Installing the Zen edition
 
 1. Download the `.xpi` file from the [latest release](https://github.com/YanivAshwal/endpaper/releases/latest). In Zen, right-click it and choose **Save Link As**.
